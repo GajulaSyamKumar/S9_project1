@@ -19,6 +19,9 @@ const Master = () => {
                     <th>enter your phone number:</th>
                     <td><input type="text" placeholder="enter your phone number"></input></td>
                 </tr>
+                <tr>
+                    <td><button class="btn-submit">Submit</td>
+                </tr>
             </tabel>
         </div>
     )
